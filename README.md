@@ -8,7 +8,7 @@ The input audio signal is analyzed frame by frame (STFT), its fundamental freque
 
 ## Why an in-depth mathematical study
 
-The goal of the thesis is not just to make autotune work, but to understand and **mathematically optimize** every stage of the pipeline (STFT, phase propagation, pitch estimation, resampling, COLA reconstruction constraints) in order to **reduce the computational cost** and make the algorithm sustainable for real-time use, with minimal latency and no audible artifacts. The detailed documentation (`documentation.pdf`) covers the theoretical foundations of these methods and the optimization choices made with real-time processing in mind.
+The goal of the thesis is not just to make autotune work, but to understand and **mathematically optimize** every stage of the pipeline (STFT, phase propagation, pitch estimation, resampling, COLA reconstruction constraints) in order to **reduce the computational cost** and make the algorithm sustainable for real-time use, with minimal latency and no audible artifacts. The detailed documentation (`thesis.pdf`) covers the theoretical foundations of these methods and the optimization choices made with real-time processing in mind.
 
 The research also covers the **original filter-bank interpretation of the phase vocoder** (the classic formulation predating the STFT-based one), included both for historical/theoretical completeness and as a comparison term for the optimizations pursued in the STFT approach. This is reflected in `FB_PhaseVocoder.m` (`FB` standing for *Filter Bank*), which implements this earlier formulation alongside the STFT-based one.
 
